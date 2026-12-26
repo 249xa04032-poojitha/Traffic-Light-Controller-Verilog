@@ -38,3 +38,6 @@ and the red, green and yellow outputs.
 - RTL coding
 - Testbench development
 - Waveform analysis
+## Simulation Output
+
+![Traffic Light Simulation Waveform](Screenshot%202026-12-26%20200601.png)
