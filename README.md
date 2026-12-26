@@ -40,4 +40,4 @@ and the red, green and yellow outputs.
 - Waveform analysis
 ## Simulation Output
 
-![Traffic Light Simulation Waveform](Screenshot 2026-12-26 212449.png)
+![Traffic Light Simulation Waveform](Screenshot%2026-12-26212449.png)
