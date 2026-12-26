@@ -40,4 +40,8 @@ and the red, green and yellow outputs.
 - Waveform analysis
 ## Simulation Output
 
-![Traffic Light Simulation Waveform](Screenshot%2026-12-26212449.png)
+## Simulation Output
+
+The following waveform shows the traffic light controller simulation, including the clock, reset, state transitions, and red, green, and yellow outputs.
+
+![Traffic Light Simulation Waveform](Screenshot%202026-12-26%20212449.png)
